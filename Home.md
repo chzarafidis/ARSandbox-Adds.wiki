@@ -1,7 +1,9 @@
-...
+Χρήσιμο:
+https://github-wiki-see.page/m/maphew/SARndbox/wiki/SARndbox-Command-Line-Options
+
+***
 
 Οδηγίες για αλλαγή του color map file
-
 Create an alternate color map file. Find “HeightColorMap.cpt” and copy it, in the same folder, to “HeightColorMap-lava.cpt”. 
 
 The four columns in cpt files are (left to right): elevation, red, green, and blue. 
