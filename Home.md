@@ -91,3 +91,5 @@ HeightColorMap.cpt
  14.0  161 161 161
  20.0  206 206 206
  25.0  255 255 255
+
+https://www.pygmt.org/dev/tutorials/advanced/3d_perspective_image.html#sphx-glr-tutorials-advanced-3d-perspective-image-py
