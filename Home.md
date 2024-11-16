@@ -1,6 +1,8 @@
 https://fabloch.github.io/sandbox/documentation.html
 https://www.youtube.com/watch?v=NXD7Dfo7Ngo 
 
+https://ica-proc.copernicus.org/articles/5/1/2023/ica-proc-5-1-2023.pdf
+
 Χρήση πολλαπλών οθονών 
 Εάν εκτελείτε ένα Sandbox AR από φορητό υπολογιστή ή εάν ο επιτραπέζιος υπολογιστής σας διαθέτει μια κύρια οθόνη εκτός από τον προβολέα sandbox, μπορείτε να πείτε στο **CalibrateProjector** και στο SARndbox να χρησιμοποιήσουν τον προβολέα και να αφήσετε την κύρια οθόνη για άλλους σκοπούς, όπως η έναρξη σεναρίων ή η **εμφάνιση δευτερεύουσας προβολής** του εικονικού τοπογραφικού χάρτη από αυθαίρετες απόψεις. Αρχικά, καθορίστε σε ποια θύρα εξόδου βίντεο είναι συνδεδεμένος ο προβολέας sandbox.
 
@@ -46,7 +48,11 @@ vi ~/src/SARndbox-2.6/RunSARndbox.sh
 
 ***
 Χρήσιμο:
+http://doc-ok.org/?p=2638#more-2638
 https://github-wiki-see.page/m/maphew/SARndbox/wiki/SARndbox-Command-Line-Options
+
+Digital elevation models (DEM)
+https://ica-proc.copernicus.org/articles/5/1/2023/ica-proc-5-1-2023.pdf
 ***
 Οδηγίες για αλλαγή του color map file
 Create an alternate color map file. Find “HeightColorMap.cpt” and copy it, in the same folder, to “HeightColorMap-lava.cpt”. 
@@ -66,3 +72,22 @@ $echo "colorMap <color map file>" > SARndbox.fifo
 to the “switch” scripts to match the color map to the texture.
 
 
+
+HeightColorMap-lava.cpt
+
+HeightColorMap.cpt
+-40.0    0   0  80
+-30.0    0  30 100
+-20.0    0  50 102
+-12.5   19 108 160
+ -0.75  24 140 205
+ -0.25 135 206 250
+ -0.05 176 226 255
+  0.0    0  97  71
+  0.25  16 122  47
+  2.5  232 215 125
+  6.0  161  67   0
+  9.0  130  30  30
+ 14.0  161 161 161
+ 20.0  206 206 206
+ 25.0  255 255 255
