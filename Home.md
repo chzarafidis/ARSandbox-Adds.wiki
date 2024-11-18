@@ -14,13 +14,14 @@ https://ica-proc.copernicus.org/articles/5/1/2023/ica-proc-5-1-2023.pdf
 `vi ~/.config/Vrui-4.6/Applications/SARndbox.cfg` 
 
 Και στα δύο αρχεία, εισαγάγετε την ακόλουθη ρύθμιση **outputName** στην υπάρχουσα ενότητα **Window**: 
-        `section Window`
-            `...`
-            `# Open the window on a specific video output port:`
-            `outputName <port name>`
-            `...`
-        `endsection`
-
+```
+section Window
+  ...
+  # Open the window on a specific video output port:
+  outputName <port name>
+  ...
+endsection
+```
 Το βοηθητικό πρόγραμμα xrandr μπορεί επίσης να χρησιμοποιηθεί για την ενεργοποίηση ή απενεργοποίηση συνδεδεμένων οθονών/προβολέων
 Ενεργοποίηση προβολέα:
 
@@ -44,14 +45,14 @@ Aπενεργοποιήση προβολέα:
 Εμφανίση μιας διαφορετικής προβολής κατά την εκκίνηση.
 Δεξί κουμπί του ποντικιού για να εμφανιστεί το κύριο μενού της εφαρμογής. 
 Μετακινήστε το ποντίκι στην τελευταία καταχώρηση, «Vrui System», και από εκεί στο υπομενού «Προβολή», μετά στην καταχώρηση «Αποθήκευση προβολής…» και αφήστε εκεί το δεξί κουμπί του ποντικιού. Αυτό θα ανοίξει ένα παράθυρο διαλόγου επιλογής αρχείου όπου μπορείτε να καθορίσετε ένα όνομα αρχείου και θέση για το αρχείο προβολής που πρόκειται να γραφτεί. Αφήστε το προεπιλεγμένο όνομα αρχείου ("SavedViewpoint0001.view") και την προεπιλεγμένη θέση (ο κατάλογος έργου του AR Sandbox) και πατήστε το κουμπί "OK". Αυτό θα κλείσει το παράθυρο διαλόγου επιλογής αρχείου και θα αποθηκεύσει την τρέχουσα προβολή στο επιλεγμένο αρχείο. 
-
-`vi ~/src/SARndbox-2.6/RunSARndbox.sh` 
-`./bin/SARndbox -uhm -fpv -wi 1 -rws **-loadView SavedViewpoint0001.view**` 
-
+```
+vi ~/src/SARndbox-2.6/RunSARndbox.sh 
+./bin/SARndbox -uhm -fpv -wi 1 -rws **-loadView SavedViewpoint0001.view**
+```
 ***
-Χρήσιμο:
-`http://doc-ok.org/?p=2638#more-2638` 
-`https://github-wiki-see.page/m/maphew/SARndbox/wiki/SARndbox-Command-Line-Options`
+Χρήσιμο:  
+http://doc-ok.org/?p=2638#more-2638  
+https://github-wiki-see.page/m/maphew/SARndbox/wiki/SARndbox-Command-Line-Options
 
 Digital elevation models (DEM)
 https://ica-proc.copernicus.org/articles/5/1/2023/ica-proc-5-1-2023.pdf
@@ -77,20 +78,6 @@ to the “switch” scripts to match the color map to the texture.
 HeightColorMap-lava.cpt
 
 HeightColorMap.cpt
-`-40.0    0   0  80`
-`-30.0    0  30 100`
-`-20.0    0  50 102`
-`-12.5   19 108 160`
- `-0.75  24 140 205`
- `-0.25 135 206 250`
- `-0.05 176 226 255`
-  `0.0    0  97  71`
-  `0.25  16 122  47`
-  `2.5  232 215 125`
-  `6.0  161  67   0`
-  `9.0  130  30  30`
- `14.0  161 161 161`
- `20.0  206 206 206`
- `25.0  255 255 255`
+
 
 https://www.pygmt.org/dev/tutorials/advanced/3d_perspective_image.html#sphx-glr-tutorials-advanced-3d-perspective-image-py
